@@ -9,7 +9,7 @@ const AdminLogin = ({ onLogin }) => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        if (credentials.username === 'bylocal' && credentials.password === '1234567') {
+        if (credentials.username === 'AdminBylocal' && credentials.password === '123456') {
             onLogin();
         } else {
             setError('Invalid credentials. Please try again.');
